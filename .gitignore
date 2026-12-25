@@ -1,0 +1,15 @@
+.direnv
+.envrc
+.zig-cache/
+**/*.pdf
+**/*.tex
+**/*.org
+**/#*#
+blog/*
+!blog/*.html
+!blog/*/
+blog/*/*
+!blog/*/*.html
+diary
+blog/untracked_wintertraining_1.html
+mental health
